@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "231734440152",
+    "project_id": "pebble-plan-bba56",
+    "storage_bucket": "pebble-plan-bba56.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:231734440152:android:73671815dafeb75b7fa7ad",
+        "android_client_info": {
+          "package_name": "com.example.pebble_plan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBapEFn0MMVwRWM-bYEFIk8lJOvCsvJjf0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
